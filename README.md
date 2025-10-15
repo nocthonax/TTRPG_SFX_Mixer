@@ -1,6 +1,6 @@
-Demo
-https://github.com/nocthonax/TTRPG_SFX_Mixer/raw/main/TransitionDemo.mp4
+## Demo
 
+[▶️ Watch the demo video](https://github.com/nocthonax/TTRPG_SFX_Mixer/blob/main/TransitionDemo.mp4)
 
 # TTRPG Sound Mixer - Setup Guide
 
